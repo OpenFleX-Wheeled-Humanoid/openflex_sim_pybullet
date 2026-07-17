@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openflex-sim-pybullet"
+version = "0.1.0"
+description = "Standalone OpenFlex PyBullet simulation package"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pybullet",
+  "imageio",
+  "numpy",
+  "trimesh",
+]
+keywords = ["openflex", "pybullet", "robotics", "simulation", "urdf"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+openflex-sim-pybullet-viewer = "openflex_sim_pybullet.cli:viewer_main"
+openflex-sim-pybullet-check = "openflex_sim_pybullet.cli:check_main"
+openflex-sim-pybullet-record-gif = "openflex_sim_pybullet.cli:record_gif_main"
+
+[tool.setuptools]
+packages = ["openflex_sim_pybullet"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+openflex_sim_pybullet = [
+  "assets/*",
+  "models/*",
+  "pybullet_meshes/*",
+  "meshes/**/*",
+]
