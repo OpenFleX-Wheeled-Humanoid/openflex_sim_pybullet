@@ -1,6 +1,6 @@
 # openflex_sim_pybullet
 
-[🌐 切换到中文 →](README_CN.md)
+[🌐 Chinese version →](README_CN.md)
 
 `openflex_sim_pybullet` is a self-contained PyBullet package for loading,
 viewing, and controlling the OpenFlex mobile manipulator. The package includes
